@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 
 function UseStateex() {
-  const [name, setName] = useState("vamsi");
+  let [name, setName] = useState("vamsi");
     const changeName=()=>
     {
         var a=prompt("enter a name: ")
